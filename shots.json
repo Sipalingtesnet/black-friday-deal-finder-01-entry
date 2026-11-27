@@ -1,5 +1,6 @@
 [
-  { "file": "1-deals.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "2-deal.jpg", "path": "#/deal/dyson-v9", "viewport": { "width": 1280, "height": 800 } },
-  { "file": "3-deal-phone.jpg", "path": "#/deal/airpods-pro-3", "viewport": { "width": 390, "height": 844 } }
+  { "file": "1-deals.jpg", "path": "#/", "viewport": { "width": 1280, "height": 800 }, "note": "cover: all 35 deals, hero numbers, search + filters, cards with sale/usual prices, discount and verdict badges" },
+  { "file": "2-deal.jpg", "path": "#/deal/glorious-gmp2-gled-mousepad", "viewport": { "width": 1280, "height": 800 }, "note": "deal detail: prices, verdict, why-it-is-a-deal paragraph, store button, three similar deals" },
+  { "file": "3-filters.jpg", "path": "#/?category=Tech&store=Satechi&minDiscount=50", "viewport": { "width": 1280, "height": 800 }, "note": "three filters applied together: category chip + store select + 50% minimum, count shows 6 deals" },
+  { "file": "4-phone.jpg", "path": "#/", "viewport": { "width": 390, "height": 844 }, "note": "phone layout: single column, stacked controls, no horizontal overflow" }
 ]

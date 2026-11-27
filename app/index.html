@@ -1,15 +1,49 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Deal List</title>
-<link rel="stylesheet" href="style.css">
-<script type="module" src="main.js"></script>
-</head>
-<body>
-<header><a href="#/">Deal List</a></header>
-<main id="app"></main>
-<footer>Eight Black Friday deals, each with the store, the price and when it was checked.</footer>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TrueDeal — Black Friday &amp; Cyber Monday 2026 deal finder</title>
+    <meta
+      name="description"
+      content="TrueDeal is a hand-checked Black Friday and Cyber Monday 2026 deal finder: 35 deals from 13 stores, each price read off the store's own page on 27 November 2026, with an honest verdict on whether it is really a deal."
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to deals</a>
+
+    <header class="topbar">
+      <div class="wrap topbar-inner">
+        <a class="brand" href="#/">
+          <span class="brand-mark" aria-hidden="true">◆</span>
+          <span class="brand-name">TrueDeal</span>
+          <span class="brand-tag">checked prices, no hype</span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="#/" data-nav="deals">All deals</a>
+          <a href="#/top" data-nav="top">Top 10</a>
+          <a href="#/stores" data-nav="stores">Stores</a>
+          <a href="#/method" data-nav="method">How we check</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="wrap"></main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <p>
+          <strong>TrueDeal</strong> — a Black Friday &amp; Cyber Monday 2026 deal finder. Every price was read off the
+          store's own page by an automated checker on 27 Nov 2026; times are shown in WIB (UTC+7).
+        </p>
+        <p class="fine">
+          Prices and stock change without notice — always confirm on the store page before buying. No affiliate links,
+          no sponsored placement, no store logos. Verdicts are the checker's own reading of the two prices it saw.
+        </p>
+      </div>
+    </footer>
+
+    <script type="module" src="main.js"></script>
+  </body>
 </html>
